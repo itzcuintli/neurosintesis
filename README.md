@@ -6,4 +6,4 @@ through a Muse 2 headset, Neurosintesis transforms brain activity
 into different auditory representations, exploring sound as a
 medium for interpreting neural signals.
 
-[▶ Watch demo](https://github.com/itzcuintli/neurosintesis/raw/refs/heads/main/output_video.mp4)
+[▶ Watch demo](https://github.com/itzcuintli/neurosintesis/blob/main/output_video.mp4)
